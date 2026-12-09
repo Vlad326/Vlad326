@@ -1,3 +1,3 @@
 ## Vlad Kolmogorov
 
-[![Telegram](https://img.shields.io/badge/Telegram-%40Dogdoghd-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Dogdoghd)
+<a href="https://t.me/Dogdoghd"><img height="24" alt="Telegram: @Dogdoghd" src="https://img.shields.io/badge/-%40Dogdoghd-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a>
